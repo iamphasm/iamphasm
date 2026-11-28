@@ -12,11 +12,11 @@
 
 - [PrivateOrganizer](https://github.com/iamphasm/PrivateOrganizer): Self-hosted personal productivity suite: with bookmarks, tasks, notes, calendar, documents, RSS reader, webtools & messaging. (Next.js 14 + Supabase + shadcn/ui)
 - [OSINTel Toolkit](https://github.com/iamphasm/OSINTel-toolkit):  Self-hosted osint toolkit with telegram scraper, link scraper, metadata extractor, image reverse search, shadowmap(geosint) (Python/Java)
-- [Puffen.org](https://www.puffen.org): a webspace with alot of different useless tools ive made. 
+- [Oculus Dei](https://github.com/iamphasm/oculus-dei): Local network inventory and vulnerability scanner built around NMAP. Multi-platform: Windows / Linux / MacOS
 
 ### 🔭 Other tools:
-[Breacher](https://github.com/iamphasm/breacher) : is a command-line tool for looking up breached credentials using the BreachDirectory API on RapidAPI. It automatically attempts to crack SHA-1 hashes using weakpass.com for each result.
- 
+- [Breacher](https://github.com/iamphasm/breacher) : is a command-line tool for looking up breached credentials using the BreachDirectory API on RapidAPI. It automatically attempts to crack SHA-1 hashes using weakpass.com for each result.
+- [Puffen.org](https://www.puffen.org): a webspace with alot of different useless tools ive made. 
  <!--
 **iamphasm/iamphasm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
