@@ -13,6 +13,8 @@
 - [PrivateOrganizer](https://github.com/iamphasm/PrivateOrganizer): Self-hosted personal productivity suite: with bookmarks, tasks, notes, calendar, documents, RSS reader, webtools & messaging. (Next.js 14 + Supabase + shadcn/ui)
 - [OSINTel Toolkit](https://github.com/iamphasm/OSINTel-toolkit):  Self-hosted osint toolkit with telegram scraper, link scraper, metadata extractor, image reverse search, shadowmap(geosint) (Python/Java)
 - [Oculus Dei](https://github.com/iamphasm/oculus-dei): Local network inventory and vulnerability scanner built around NMAP. Multi-platform: Windows / Linux / MacOS
+- [Weekly Recap Platform](https://github.com/iamphasm/weekly-recap-platform): A weekly recap quiz platform for teachers, built for plain LAMP hosting (PHP + MySQL).
+
 
 ### 🔭 Other tools:
 - [Breacher](https://github.com/iamphasm/breacher) : is a command-line tool for looking up breached credentials using the BreachDirectory API on RapidAPI. It automatically attempts to crack SHA-1 hashes using weakpass.com for each result.
